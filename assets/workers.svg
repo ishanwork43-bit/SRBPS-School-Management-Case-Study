@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="26" viewBox="0 0 143 26" role="img" aria-label="Cloudflare · Workers">
+  <rect width="143" height="26" rx="5" fill="#243747"/>
+  <path d="M78 0h60q5 0 5 5v16q0 5-5 5h-60z" fill="#a9470e"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="white">
+    <text x="39.0" y="17" font-weight="bold">Cloudflare</text>
+    <text x="110.5" y="17">Workers</text>
+  </g>
+</svg>

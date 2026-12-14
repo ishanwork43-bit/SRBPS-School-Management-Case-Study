@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="School homepage screenshot placeholder" viewBox="0 0 720 414" width="720" height="414">
+  <rect width="720" height="414" fill="#f8f5ee"/>
+  <path d="M0 0h720v68H0z" fill="#163b32"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="32" y="42" font-size="20" font-weight="bold" fill="#eddebc" letter-spacing="2">SRBPS   /   01</text>
+    <text x="688" y="42" font-size="21" text-anchor="end" fill="white">Desktop</text>
+    <rect x="23" y="91" width="674" height="300" stroke="#cdbb9b" stroke-dasharray="8 7" fill="none" stroke-width="2"/>
+    <g transform="translate(360,183)" stroke="#30594f" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-46-24Q-18-26 0-11Q18-26 46-24V26Q20 24 0 39Q-20 24-46 26Z M0-11V39 M-33-9L-13-3 M33-9L13-3 M-33 4L-13 10 M33 4L13 10"/></g>
+    <g text-anchor="middle">
+      <text x="360" y="299" font-size="44" font-family="Georgia, Liberation Serif, serif" fill="#163b32">School homepage</text>
+      <text x="360" y="345" font-size="19" font-weight="bold" letter-spacing="2.8" fill="#6b5833">SCREENSHOT PLACEHOLDER</text>
+    </g>
+  </g>
+</svg>

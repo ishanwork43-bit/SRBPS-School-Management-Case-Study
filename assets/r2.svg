@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="26" viewBox="0 0 97 26" role="img" aria-label="R2 · Storage">
+  <rect width="97" height="26" rx="5" fill="#243747"/>
+  <path d="M36 0h56q5 0 5 5v16q0 5-5 5h-56z" fill="#26614c"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="white">
+    <text x="18.0" y="17" font-weight="bold">R2</text>
+    <text x="66.5" y="17">Storage</text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="26" viewBox="0 0 92 26" role="img" aria-label="D1 · SQLite">
+  <rect width="92" height="26" rx="5" fill="#243747"/>
+  <path d="M36 0h51q5 0 5 5v16q0 5-5 5h-51z" fill="#245e72"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="white">
+    <text x="18.0" y="17" font-weight="bold">D1</text>
+    <text x="64.0" y="17">SQLite</text>
+  </g>
+</svg>

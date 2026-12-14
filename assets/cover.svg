@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="338" viewBox="0 0 1280 338" role="img" aria-labelledby="title desc">
+  <title id="title">SRBPS School Management Platform</title>
+  <desc id="desc">A full-stack engineering case study. An open book in gold linework against deep green.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#102932"/><stop offset="1" stop-color="#153e34"/>
+    </linearGradient>
+    <pattern id="rule" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.15" fill="#d4b77a" opacity=".22"/>
+    </pattern>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1280v338H0z"/>
+  <path fill="url(#rule)" d="M820 0h460v338H820z"/>
+  <path stroke="#d4b77a" stroke-width="5" d="M0 335.5h1280"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <path d="M65 60h44" stroke="#d4b77a" stroke-width="2.5"/>
+    <text x="126" y="67" font-size="19" font-weight="bold" letter-spacing="3.8" fill="#e4c989">FULL-STACK CASE STUDY</text>
+    <text x="60" y="193" fill="#fbf7ef" font-family="Georgia, Liberation Serif, serif" font-size="120" letter-spacing="1">SRBPS</text>
+    <text x="65" y="263" font-size="44" letter-spacing="-.5" fill="#f5f1e8">School Management Platform</text>
+  </g>
+  <g transform="translate(1032,166)" fill="none" stroke="#dfc189">
+    <circle r="225" stroke-opacity=".15"/><circle r="197" stroke-opacity=".25"/>
+    <circle r="132" fill="#143933" stroke-width="1.5" stroke-opacity=".7"/>
+    <circle r="122" stroke-opacity=".45"/>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0-86V-63 M-28-80L-20-60 M28-80L20-60 M-51-65L-36-50 M51-65L36-50" stroke-width="3"/>
+      <path d="M-27-24a27 27 0 0 1 54 0" stroke-width="3.5"/>
+      <path d="M0 2Q-31-29-77-22V44Q-36 38 0 68Q36 38 77 44V-22Q31-29 0 2Z" stroke-width="4" stroke="#f8f5ee"/>
+      <path d="M0 2V68 M-90-8V57Q-44 51-10 76 M90-8V57Q44 51 10 76" stroke-width="3.5"/>
+      <path d="M-60-4Q-35-4-16 10 M-60 10Q-35 10-16 24 M-60 24Q-35 24-16 38 M60-4Q35-4 16 10 M60 10Q35 10 16 24 M60 24Q35 24 16 38" stroke-width="2" opacity=".78"/>
+    </g>
+  </g>
+</svg>

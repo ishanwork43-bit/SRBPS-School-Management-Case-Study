@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Printable form screenshot placeholder" viewBox="0 0 720 414" width="720" height="414">
+  <rect width="720" height="414" fill="#f8f5ee"/>
+  <path d="M0 0h720v68H0z" fill="#163b32"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="32" y="42" font-size="20" font-weight="bold" fill="#eddebc" letter-spacing="2">SRBPS   /   04</text>
+    <text x="688" y="42" font-size="21" text-anchor="end" fill="white">A4 preview</text>
+    <rect x="23" y="91" width="674" height="300" stroke="#cdbb9b" stroke-dasharray="8 7" fill="none" stroke-width="2"/>
+    <g transform="translate(360,183)" stroke="#30594f" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-24-20V-39H24V-20 M-24 18H-40V-19H40V18H24 M-24 5H24V39H-24Z M-12 17H12 M-12 27H4 M20-6H25"/></g>
+    <g text-anchor="middle">
+      <text x="360" y="299" font-size="44" font-family="Georgia, Liberation Serif, serif" fill="#163b32">Printable form</text>
+      <text x="360" y="345" font-size="19" font-weight="bold" letter-spacing="2.8" fill="#6b5833">SCREENSHOT PLACEHOLDER</text>
+    </g>
+  </g>
+</svg>

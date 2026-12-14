@@ -1,15 +1,17 @@
-# Screenshot gallery — planned captures
+[← Case study](../README.md)
 
-No actual screenshots are published yet. These are labeled placeholders for reviewed screenshots.
+# Interface gallery
 
-| Capture | Status |
-|---|---|
-| Public desktop homepage | Pending |
-| Public mobile homepage | Pending |
-| Public dark theme | Pending |
-| Public campus gallery | Pending |
-| Synthetic administration workflow | Optional; pending |
+These illustrations reserve space for approved screenshots. They contain no application captures or student information.
 
-Use only school-approved public photographs or synthetic demonstration data. Never publish real student or parent information, credentials, private URLs, browser notifications, exports, or recovery material. Administrative screenshots are optional.
+| Public website | Mobile experience |
+| --- | --- |
+| ![Placeholder for the desktop homepage](school-website.svg) | ![Placeholder for Hindi mobile navigation](mobile-hindi.svg) |
+| School information and admission enquiry | Language controls and mobile menu |
 
-[View the public website](https://srbpsnaharpur.com)
+| Office workflow | Printed output |
+| --- | --- |
+| ![Placeholder for record search](record-search.svg) | ![Placeholder for the printable form](print-form.svg) |
+| Search and class filters using synthetic data | Blank A4 admission form |
+
+Only school-approved public imagery and isolated demonstrations with fictitious data belong in this gallery. Exclude identifiable students, browser address bars, account details, downloads, notifications and file metadata.
